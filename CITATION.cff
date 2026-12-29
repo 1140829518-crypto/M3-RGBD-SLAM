@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript; no publication DOI is assigned here."
+authors:
+  - family-names: Dong
+    given-names: Jianing
+  - family-names: Wang
+    given-names: Chunyan
+title: "Dynamic RGB-D SLAM via Pixel-Level Semantic Association Filtering"
+type: software
+license: GPL-3.0-or-later

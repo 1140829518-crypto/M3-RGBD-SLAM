@@ -1,0 +1,65 @@
+[
+  {
+    "sequence": "1_desk",
+    "frames": 595,
+    "camera": "configs/cameras/1_desk.yaml",
+    "camera_sha256": "1e955558b73e5eecd4070f04d33233fe5034da13f18565093e965d95b1eb5d7a",
+    "association_sha256": "a91dbac81d7e81ec2be28f9618a1bea1369236e6c892c68def203530e0652ab2",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "1_rpy",
+    "frames": 694,
+    "camera": "configs/cameras/1_rpy.yaml",
+    "camera_sha256": "1e955558b73e5eecd4070f04d33233fe5034da13f18565093e965d95b1eb5d7a",
+    "association_sha256": "83d6b6cc24fd785edb6b1e1ae1f19695a0afc8148691ca5eb0aea640da5b0019",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "3_walking_xyz",
+    "frames": 827,
+    "camera": "configs/cameras/3_walking_xyz.yaml",
+    "camera_sha256": "0b008712815483bd7543be141a871113a72c9a73cd33fee53f2941d75a110c70",
+    "association_sha256": "ab704a8160ae078e63de1b3f84498ebe2cfcf1561713f0ba9f73ea6d205c8fa0",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "3_walking_rpy",
+    "frames": 866,
+    "camera": "configs/cameras/3_walking_rpy.yaml",
+    "camera_sha256": "0b008712815483bd7543be141a871113a72c9a73cd33fee53f2941d75a110c70",
+    "association_sha256": "34e8fb45667449f11d853de05f3a3eab9748c5559fc093e7004644b4c70607f3",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "3_walking_halfsphere",
+    "frames": 1021,
+    "camera": "configs/cameras/3_walking_halfsphere.yaml",
+    "camera_sha256": "0b008712815483bd7543be141a871113a72c9a73cd33fee53f2941d75a110c70",
+    "association_sha256": "82cba27e140ddb5c6b84039bf22ae91e04524ba841293449f7a96836f997c347",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "rgbd_bonn_person_tracking",
+    "frames": 580,
+    "camera": "configs/cameras/rgbd_bonn_person_tracking.yaml",
+    "camera_sha256": "1fcea6f9f2e2cf391652e9b4a8bac42991ccb450a0f567b3668a601d3af4361c",
+    "association_sha256": "bef821d66e0265e279fcbabbfd6a1f854d279c21c648de1e598414e2184438ac",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  },
+  {
+    "sequence": "rgbd_bonn_synchronous",
+    "frames": 332,
+    "camera": "configs/cameras/rgbd_bonn_synchronous.yaml",
+    "camera_sha256": "1fcea6f9f2e2cf391652e9b4a8bac42991ccb450a0f567b3668a601d3af4361c",
+    "association_sha256": "e4da77c76a5aa47af256d1af41a392db8e829531cca5a71d862e31fa3c6b61eb",
+    "input_order": "frozen association file order",
+    "association_redistributed": false
+  }
+]

@@ -1,0 +1,27 @@
+--- IBGPR_FULL_SEQUENCE_BASELINE_20261215_01/off_Optimizer.cc.cpp	2026-12-15 17:11:17.135516889 +0800
++++ M3_FINAL_ISOLATED_MASK_VS_BBOX_VALIDATION_20261219_01/SOURCE/Optimizer.cc	2026-12-19 17:23:33.857481628 +0800
+@@ -43,6 +43,8 @@
+ */
+ 
+ #include "Optimizer.h"
++#include "RegionAudit.h"
++thread_local int M3RegionAudit::originalGraphEdges = -1;
+ #include <chrono>
+ #include "IBGPRPoseBackend.h"
+ #include "IBGPRPoseProvenance.h"
+@@ -682,6 +684,7 @@
+ 
+ PoseOptimizationResult Optimizer::PoseOptimizationWithResult(Frame* pFrame)
+ {
++    M3RegionAudit::originalGraphEdges = -1;
+     if(pFrame && pFrame->mTemporalCopyAdmission.active &&
+        !TrackingTemporaryMapPoints::CurrentThreadCoversActiveTemporarySlots(pFrame->mvpMapPoints))
+         throw std::logic_error("PoseOptimization temporary Frame reader is not admitted");
+@@ -1089,6 +1092,7 @@
+     } // 离开临界区
+ 
+     // 如果没有足够的匹配点,那么就只好放弃了
++    M3RegionAudit::originalGraphEdges = static_cast<int>(optimizer.edges().size());
+     PG_EVENT(PreGraph::Boundary,210,PreGraph::U,PreGraph::U,nInitialCorrespondences); // PG12_ADDED
+     if(nInitialCorrespondences<3)
+     {

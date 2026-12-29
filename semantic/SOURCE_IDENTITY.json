@@ -1,0 +1,8 @@
+{
+  "frozen_sha256": "76b18dd7373ffbef1d25e46aa8248d719f21646063caed1f4c8bff6dd64ce955",
+  "published_sha256": "9c9c53e0966859cf956b92f4682ef89d5337e6747dd0163142477a506bccf267",
+  "edits": "Environment-supplied source, weight and output paths only; tensor operations, thresholds, geometry and IPC format unchanged.",
+  "model_sha256": "78558867515e9d9654c52ed87c40c22d90a983bea63450c611cbd8c2b13e3aa2",
+  "yolov5_tag": "v7.0",
+  "code_archive_sha256": "a40568a7979c4b27195d198987e49610de86b038b044f2521f5515455571f852"
+}

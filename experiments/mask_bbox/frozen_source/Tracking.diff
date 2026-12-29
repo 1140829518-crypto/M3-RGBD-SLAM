@@ -1,0 +1,20 @@
+--- IBGPR_STAGE14_FINAL_ONLINE_VALIDATION/BUILD/Tracking.cc	2026-12-16 21:00:51.357740211 +0800
++++ M3_FINAL_ISOLATED_MASK_VS_BBOX_VALIDATION_20261219_01/SOURCE/Tracking.cc	2026-12-19 17:15:39.710789441 +0800
+@@ -93,7 +93,7 @@
+ #endif
+ 
+ 
+-#include "@M3_EVIDENCE_ROOT@/IBGPR_STAGE12_EVENT_TRIGGERED_SEGMENTATION/CODE/Stage12.h"
++#include "Stage12.h"
+ using namespace std;
+ 
+ // IBGPR_BRANCH_TRACE_BEGIN: file-local bounded values; no object addresses.
+@@ -788,7 +788,7 @@
+     const auto s12=Stage12::filter(mCurrentFrame,mLastFrame,mLastProcessedState,s12min);
+     const auto s12start=std::chrono::steady_clock::now();
+     const auto result=Optimizer::PoseOptimizationWithResult(&mCurrentFrame);
+-    Stage12::post(s12,static_cast<int>(result.disposition),result.inliers,s12min,std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-s12start).count());
++    Stage12::post(s12,mCurrentFrame,static_cast<int>(result.disposition),result.inliers,s12min,std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-s12start).count());
+ #ifdef B44_FORENSICS_ENABLED
+     if(AssociationForensics::Enabled()) {
+         AssociationForensics::Event event;
