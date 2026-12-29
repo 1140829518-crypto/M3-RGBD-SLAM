@@ -58,4 +58,4 @@ The completed paper counts435 selected complete runs,431 globally evaluable traj
 
 ## Release, licence and data
 
-The fixed paper tag is `m3-applied-intelligence-v1.0.0`; the Git commit, `SHA256SUMS` and `SOURCE_IDENTITIES.csv` identify this release. GPLv3 and retained third-party notices apply; see `docs/THIRD_PARTY_NOTICES.md`. No credentials, original experiment logs, datasets, vocabulary or model weights are newly published. Data/supporting records follow the manuscript's actual availability arrangement. No SLAM or optimizer execution was performed while preparing this release.
+The fixed paper tag is `m3-applied-intelligence-v1.0.1`; the Git commit, `SHA256SUMS` and `SOURCE_IDENTITIES.csv` identify this release. GPLv3 and retained third-party notices apply; see `docs/THIRD_PARTY_NOTICES.md`. No credentials, original experiment logs, datasets, vocabulary or model weights are newly published. Data/supporting records follow the manuscript's actual availability arrangement. No SLAM or optimizer execution was performed while preparing this release.
